@@ -27,3 +27,6 @@ while cola1:
     eliminar =cola1.pop(0)
     print("el valor es: ",eliminar)
 print("la cola esta vacia")
+
+#Lizette Vázquez Cortes 
+    
