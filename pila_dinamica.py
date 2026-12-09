@@ -20,3 +20,6 @@ print("La pila esta vacia?: ",esta_vacia)
 
 tamaño = len(pila)
 print("El tamaño es: ",tamaño)
+
+#Lizette Vázquez Cortes 
+    
