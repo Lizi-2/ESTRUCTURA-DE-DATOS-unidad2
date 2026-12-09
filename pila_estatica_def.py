@@ -50,3 +50,6 @@ for i in range(capacidad_maxima):
 print(pila)
 
 push
+
+#Lizette Vázquez Cortes 
+    
