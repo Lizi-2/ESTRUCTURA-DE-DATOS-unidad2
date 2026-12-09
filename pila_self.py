@@ -12,3 +12,6 @@ class Pila:
 liz = Pila()
 liz.push(10)
 liz.mostrar()
+
+#Lizette Vázquez Cortes 
+    
