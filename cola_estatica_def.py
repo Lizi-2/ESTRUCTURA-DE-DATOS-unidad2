@@ -33,4 +33,6 @@ print(cola)
 mostrar_extremos()
 dequeue()
 print(cola)     
-   
+
+#Lizette Vázquez Cortes 
+    
