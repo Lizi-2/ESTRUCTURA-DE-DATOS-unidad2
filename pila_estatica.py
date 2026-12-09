@@ -36,3 +36,7 @@ else:
     elemento_eliminados = pila.pop()
     print("El elemento eliminado es: ",elemento_eliminados)
 print(pila)        
+
+
+#Lizette Vázquez Cortes 
+    
