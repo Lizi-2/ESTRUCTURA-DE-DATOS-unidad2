@@ -26,3 +26,6 @@ else:
     print("DEQUEUE Eliminado: ",eliminado)
 
 print(cola)
+
+#Lizette Vázquez Cortes 
+    
