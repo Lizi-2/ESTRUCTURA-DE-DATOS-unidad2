@@ -56,3 +56,6 @@ mi_cola.mostrar()
 
 print("El elemento eliminado es: ",mi_cola.dequeue())
 mi_cola.mostrar()
+
+#Lizette Vázquez Cortes 
+    
