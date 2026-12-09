@@ -41,3 +41,6 @@ mi_cola.mostrar()
 mi_cola.dequeue()
 
 mi_cola.mostrar()
+
+#Lizette Vázquez Cortes 
+    
