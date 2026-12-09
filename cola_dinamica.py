@@ -28,3 +28,6 @@ for i in range(numero):
     dato = input("Ingresa el dato que deseas agregar: ")
     cola.append(dato)    
 print(cola)    
+
+#Lizette Vázquez Cortes 
+    
