@@ -15,3 +15,6 @@ print(pila)
 eliminar = pila.pop()
 print("El elemento eliminado es: ", eliminar)
 print("La pila final es: ",pila)
+
+#Lizette Vázquez Cortes 
+    
